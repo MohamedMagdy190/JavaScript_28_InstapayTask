@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.css" integrity="sha512-zylce7fP6h4usg536JBTRj2rt7q22Z0qicHSlgSK53Irtfkz37ate3KCQ59du+aXZV6R3yyL2X1LyGKBEUMZaw==" crossorigin="anonymous" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+  <body>
+    <div class="bg-white shadow rounded border p-3 d-flex flex-column gap-3 col-12 col-md-4">
+      <h1>Your Balance is : <span>----</span></h1>
+      <input placeholder="Enter Amount" type="number" class="form-control" />
+      <button class="btn btn-success" onclick="deposit()">Deposit </button>
+      <button class="btn btn-danger" onclick="withdraw()">Withdraw </button>
+    </div>
+
+    <table class="table table-dark table-bordered">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Before Balance</th>
+          <th>Amount</th>
+          <th>Type</th>
+          <th>After Balance</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
